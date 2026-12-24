@@ -1,0 +1,15 @@
+node_modules/
+site/
+extension/dist/
+extension/*.zip
+data/
+
+# Private: keys, logins and server details. Never commit these.
+.env
+.env.*
+!.env.example
+infra/
+*.tfstate*
+*.tfvars
+*.pem
+*.key

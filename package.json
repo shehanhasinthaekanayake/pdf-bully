@@ -1,0 +1,46 @@
+{
+  "name": "pdf-bully",
+  "version": "2.0.0",
+  "description": "PDF tools that run in the browser, with a small server for Office files and payments",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "build": "node build.mjs",
+    "start": "node server/server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "account": "node server/account.mjs",
+    "share": "node share.mjs",
+    "fonts": "node fonts.mjs",
+    "extension": "node extension/build.mjs"
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "devDependencies": {
+    "@cantoo/pdf-lib": "^2.11.1",
+    "@expo-google-fonts/arimo": "^0.4.3",
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
+    "@tesseract.js-data/deu": "^1.0.0",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/fra": "^1.0.0",
+    "@tesseract.js-data/hin": "^1.0.0",
+    "@tesseract.js-data/por": "^1.0.0",
+    "@tesseract.js-data/sin": "^1.0.0",
+    "@tesseract.js-data/spa": "^1.0.0",
+    "@tesseract.js-data/tam": "^1.0.0",
+    "bidi-js": "^1.1.0",
+    "docx": "^9.19.0",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "harfbuzzjs": "^1.6.4",
+    "legacy-fonts-to-unicode": "^1.0.0",
+    "pdfjs-dist": "^6.5.438",
+    "playwright-core": "^1.66.1",
+    "pptxgenjs": "^4.0.0",
+    "tesseract.js-core": "^7.0.0",
+    "wawoff2": "^2.0.1",
+    "write-excel-file": "^4.1.23"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}

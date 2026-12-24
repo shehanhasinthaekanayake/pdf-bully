@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "PDF Bully: merge, split and PDF from pictures",
+  "short_name": "PDF Bully",
+  "version": "1.0.0",
+  "description": "Merge PDFs, split them, remove pages and turn pictures into a PDF. Works offline. Your files never leave your computer.",
+  "action": { "default_title": "Open PDF Bully" },
+  "background": { "service_worker": "background.js" },
+  "icons": { "16": "icon-16.png", "48": "icon-48.png", "128": "icon-128.png" },
+  "content_security_policy": { "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'" }
+}
