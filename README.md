@@ -4,7 +4,15 @@ A Node.js website with 45 PDF tools and a page that writes letters. 42 work in t
 
 The live website is [pdfbully.com](https://pdfbully.com).
 
-The code is not licensed for use yet. A licence will be added before it is published.
+## Licence
+
+Copyright 2026 Super QA Pvt Ltd. The source is available under the [PolyForm Shield License 1.0.0](LICENSE.md). In short, and without replacing the licence text:
+
+- You may read, use, change and share the code, also at work.
+- You may not use it to provide a product that competes with PDF Bully, even a free one.
+- Pass on the licence and its "Required Notice" line with every copy.
+
+This is source-available, not open source. The licence covers the code, not the brand: the name "PDF Bully" and the bull logo may not be used for your own version, so change `siteName` in `src/settings.mjs` and the logo in `src/logo.mjs`. Software by others keeps its own licence, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Run it
 
